@@ -1,0 +1,3 @@
+# Default owner for everything. Listed paths stay owned if the default ever changes.
+* @one-autumn-evening
+/.github/ @one-autumn-evening
